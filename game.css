@@ -105,6 +105,68 @@ dialog:has(.voyage) #content{padding:7px 9px 10px;touch-action:pan-y}
 @media(max-width:365px){.ptabs button{font-size:12px}.pguide b{font-size:14px}.paris .pcount{font-size:11px}.psniff{padding:4px 7px}.pguide canvas{width:41px;height:41px}.paris .pscope{width:94px;font-size:13px;padding:5px}.psaved{padding:0 5px}.pfocus{font-size:10px}.ppin span,.ppin.cluster span{width:26px;height:26px}.ptitle b{font-size:13px}}
 @media(min-height:750px) and (prefers-reduced-motion:no-preference){.ppin.chosen span{animation:bobpin .35s ease-out}@keyframes bobpin{50%{transform:translateY(-5px)}}}
 
+/* Pine linen, cream paper and snapshots tucked into the same cabin notebook. */
+.pane .logTabs{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:4px;padding:3px;background:#edd8b3;border-radius:12px}
+.logTabs button{position:relative;min-height:40px;border-radius:9px;font-size:14px;color:#664933}
+.logTabs [aria-pressed=true]{background:var(--pine);color:#fff4ce;box-shadow:0 2px #caa76a,inset 0 2px #ffffff18}
+.logTabs i{display:inline-block;width:7px;height:7px;background:#bb4b39;border-radius:50%;vertical-align:3px}
+#content .fieldPrint{display:block;width:100%;margin:2px auto;max-width:min(100%,52dvh);min-width:0;position:relative;border-radius:3px;background:#fffbec;box-shadow:0 0 0 1px #b89a733d,0 3px 4px #75472536;touch-action:pan-y}
+#content .fieldPrint canvas,.photoGrid .snap canvas,.memorySheet{display:block;width:100%;height:auto;max-height:none;object-fit:contain;image-rendering:auto}
+#content .fieldPrint:before{content:'';position:absolute;top:-5px;left:40%;width:20%;height:13px;transform:rotate(-2deg);background:repeating-linear-gradient(-40deg,#e7bd77c9 0 5px,#ffe0a2ce 5px 10px);box-shadow:0 1px 2px #604d2730}
+.wishHero span,.wishPaper b,.wishLink,.dreamWas b,.dreamHero b,.wishTotals,.snap span,.wishHero span b{display:flex;align-items:center;gap:7px}
+.wishHero span,.wishTotals,.snap span{justify-content:space-between}
+.wishHero span{border-top:1px dashed #d2b88a;font-size:15px;text-align:left;padding:9px 10px;overflow-wrap:anywhere;line-height:1.55}
+.wishHero span i{color:var(--pine);font-style:normal;flex:none;font-size:14px}
+.dreamHeart,.snap svg{color:#bd4a3e;flex:none}
+.pane .wishLink{min-height:44px;background:#ffead1;border-radius:10px;border:1px solid #d59c70;color:#984036;justify-content:center}
+.wishPaper,.photoNote{display:grid;gap:6px;padding:10px 12px;border:1px solid #d9b786;background:#fffbeb;border-radius:11px;overflow-wrap:anywhere;font-size:14px}
+.wishPaper input,.photoNote textarea{border-radius:0;border:0;border-bottom:1px dashed #bf9964;width:100%;min-width:0;min-height:42px;padding:6px 2px;font-size:16px;background:none;font-weight:600;user-select:text;-webkit-user-select:text}
+.photoNote textarea{resize:vertical;min-height:72px;line-height:1.6}
+.wishTotals{padding:1px 3px;flex-wrap:wrap}
+.wishTotals b{font-size:15px}
+.wishTotals button,.wishTotals small{font-size:12px;color:#785b3e;font-weight:550}
+.wishTotals button{font-weight:700;font-size:13px;color:var(--pine);min-height:38px;margin-block:-6px}
+.wishTotals button[aria-pressed=true]{text-decoration:underline;text-underline-offset:3px}
+.dreamStops{display:grid;gap:0;grid-template-columns:minmax(0,1fr);background:#fffcef;border:1px solid #d7bb8d;padding:0 10px;border-radius:12px}
+.dreamStop{display:grid;align-items:center;grid-template-columns:26px minmax(0,1fr) auto;gap:8px;text-align:left;min-height:63px;padding:6px 0}
+.dreamStop i{display:grid;place-items:center;width:25px;height:25px;background:#356e5d;color:#fff4cf;border-radius:50%;font:700 15px Georgia,serif}
+.dreamStop+.dreamStop{border-top:1px dashed #d9bf92}
+.dreamStop span>*{display:block;white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.dreamStop small,.dreamChoice small,.dreamWas small,.photoLine small{font-size:12px;color:#7a5735;font-weight:550;line-height:1.5}
+.dreamStop strong{font-size:13px;color:var(--pine);font-variant-numeric:tabular-nums}
+.dreamPicks{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:7px}
+.dreamChoice{background:#fffaea;border-radius:5px;text-align:center;padding:4px 4px 7px;box-shadow:0 2px 3px #71402830;min-width:0;border:1px solid #caae7d87}
+.dreamChoice img{aspect-ratio:5/3;width:100%;height:auto;display:block;image-rendering:pixelated;background:#f1ddbb}
+.dreamChoice b,.dreamChoice small{display:block;margin-top:3px;font-size:14px}
+.dreamChoice small{font-size:11px;margin-top:2px}
+#feedback .undoWish{font-size:14px;min-height:34px;text-decoration:underline;color:var(--pine);padding:0 7px}
+.albumFirst{display:grid;gap:3px;margin:8px auto 4px;text-align:center;overflow-wrap:anywhere}
+.albumFirst b{font-size:17px}
+.albumFirst p{margin:0;color:#7b5936;font-size:14px}
+.photoCover small{position:absolute;top:7%;left:0;padding:4px 10px;color:#fff4d9;background:#a64440;border-radius:0 5px 5px 0;box-shadow:0 2px #693e2733;font-size:12px}
+.photoGrid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));align-items:start;gap:10px;padding:10px;background-color:#f0d7ac;background-image:repeating-linear-gradient(#87582108 0 2px,transparent 2px 5px);border-radius:11px}
+.photoGrid .snap{position:relative;padding:1px 1px 4px;background:#fffbec;border-radius:2px;box-shadow:0 2px 4px #744b2e48}
+.snap span{padding:4px 6px 1px;font-size:13px}
+.snap svg{width:13px}
+.snap i{position:absolute;top:4px;right:4px;border-radius:6px;background:#ad3e33;color:#fffbea;padding:1px 5px;font-style:normal;font-size:11px}
+.dreamWas{display:grid;gap:3px;padding:10px 12px;border-radius:9px;color:#744430;background:#f8dfbf;overflow-wrap:anywhere}
+.dreamWas b,.photoLine span{line-height:1.6}
+.photoLine{display:grid;gap:5px;padding:10px 12px;text-align:left;background:#fffced;border:1px solid #d6ba8b;border-left:4px solid #47806d;border-radius:8px;overflow-wrap:anywhere}
+.photoLine small{color:var(--pine);font-weight:700}
+.photoLine span{font-size:15px;font-weight:550}
+#content .memorySheet{border-radius:5px;box-shadow:0 2px #75593133}
+#content .wishArrived{background:#ffe5cb}
+@media(min-height:720px){.dreamStop{min-height:68px}.dreamPicks{gap:9px}}
+@media(max-height:660px){#content .fieldPrint{max-width:min(100%,50dvh)}.dreamChoice small{display:none}}
+@media(max-width:350px){.dreamStop{column-gap:5px}.dreamStop strong{font-size:12px}.dreamChoice small{font-size:10px}.dreamChoice b{font-size:13px}}
+@media(prefers-reduced-motion:no-preference){.firstPrint{animation:keepPrint .43s cubic-bezier(.27,.75,.19,1) both}@keyframes keepPrint{0%{opacity:0;transform:translateY(12px) rotate(3deg)}100%{opacity:1;transform:none}}}
+
+.pane .paperPrivate{display:flex;align-items:center;justify-content:center;gap:8px;min-height:48px;color:var(--pine);font-size:15px;font-weight:650}
+.pane .paperPrivate input{width:21px;height:21px;accent-color:var(--pine);margin:0}
+#content .pdfPrint{max-width:min(100%,42dvh)}
+.dreamStops{max-height:min(34dvh,328px);overflow-y:auto;scrollbar-color:#ad8555 #fffcef;overscroll-behavior:auto}
+.photoGrid .snap:last-child:nth-child(odd){width:calc(50% - 5px);grid-column:span 2;justify-self:center}
+
 *{box-sizing:border-box;-webkit-tap-highlight-color:transparent}
 :root{--ink:#543923;--pine:#285b4c;--paper:#fff3d4;--top:max(9px,env(safe-area-inset-top));--bottom:max(9px,env(safe-area-inset-bottom))}
 body{margin:0;background:#284f44;font:600 15px/1.45 ui-rounded,"PingFang SC","Microsoft Yahei",system-ui,sans-serif;color:var(--ink);overscroll-behavior:none}
